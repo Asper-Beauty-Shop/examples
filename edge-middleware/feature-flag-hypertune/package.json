@@ -16,7 +16,7 @@
     "@vercel/flags": "2.5.1",
     "@vercel/toolbar": "^0.1.15",
     "hypertune": "2.4.0",
-    "next": "^16.0.10",
+    "next": "^16.2.3",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
     "server-only": "^0.0.1"
